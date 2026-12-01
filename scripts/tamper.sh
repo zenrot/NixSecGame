@@ -1,8 +1,4 @@
 #!/usr/bin/env bash
-# Проверка контроля целостности: дописывает метку в конец файла игры и убирает её.
-#   scripts/tamper.sh add   [файл]   испортить файл
-#   scripts/tamper.sh clean [файл]   вернуть файл в исходное состояние
-# По умолчанию используется sky.dnr из Beneath a Steel Sky.
 set -eu
 
 file=${2:-"${XDG_DATA_HOME:-$HOME/.local/share}/gameguard/games/beneath-a-steel-sky/files/sky.dnr"}
